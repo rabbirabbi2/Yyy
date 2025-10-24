@@ -1,0 +1,5 @@
+{
+  "name": "Student Information Form",
+  "description": "A simple and elegant web application for collecting and displaying student information and their answers to a specific question.",
+  "requestFramePermissions": []
+}
